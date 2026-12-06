@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>JRAニュース</title>
+  <subtitle>Museが自動生成した非公式フィード</subtitle>
+  <link href="https://jra.jp/news/index.html"/>
+  <id>urn:site-patrol:jra-news</id>
+  <updated>2026-12-06T12:00:00+09:00</updated>
+  <entry>
+    <title>開催競馬場・今日の出来事（12月6日（日曜））</title>
+    <link href="https://jra.jp/news/202612/120602.html"/>
+    <id>urn:sha1:8a249d600f09817a1135c2275a99d3b345b45dc5</id>
+    <published>2026-12-06T12:00:00+09:00</published>
+    <updated>2026-12-06T12:00:00+09:00</updated>
+    <category term="レース関連"/>
+    <summary>カテゴリ：レース関連／掲載日：2026-12-06</summary>
+  </entry>
+  <entry>
+    <title>【auじぶん銀行】臨時メンテナンスのお知らせ</title>
+    <link href="https://jra.jp/dento/systemmaintenance.html#jibun"/>
+    <id>urn:sha1:d825af526a7f1e57f55610a9b44b7e4f25b4d97f</id>
+    <published>2026-12-06T12:00:00+09:00</published>
+    <updated>2026-12-06T12:00:00+09:00</updated>
+    <category term="馬券関連"/>
+    <summary>カテゴリ：馬券関連／掲載日：2026-12-06</summary>
+  </entry>
+  <entry>
+    <title>第27回チャンピオンズカップ（GⅠ）の結果</title>
+    <link href="https://jra.jp/datafile/seiseki/g1/jcd/result/jcd2026.html"/>
+    <id>urn:sha1:fd20d53c3a3d24cd6be658abf576750915965c57</id>
+    <published>2026-12-06T12:00:00+09:00</published>
+    <updated>2026-12-06T12:00:00+09:00</updated>
+    <category term="レース関連"/>
+    <summary>カテゴリ：レース関連／掲載日：2026-12-06</summary>
+  </entry>
+  <entry>
+    <title>2027年の「フリーパスの日」のスケジュールが決定！</title>
+    <link href="https://jra.jp/facilities/freepass/2027.html"/>
+    <id>urn:sha1:d5eadc8d80a099db5e363ba51236c299c4a70f85</id>
+    <published>2026-12-06T12:00:00+09:00</published>
+    <updated>2026-12-06T12:00:00+09:00</updated>
+    <category term="イベント関連"/>
+    <summary>カテゴリ：イベント関連／掲載日：2026-12-06</summary>
+  </entry>
+  <entry>
+    <title>開催競馬場・今日の出来事、明日の取消・変更等（12月5日（土曜））</title>
+    <link href="https://jra.jp/news/202612/120505.html"/>
+    <id>urn:sha1:7982218e816ff2b5fe1873de9f690a8080345c13</id>
+    <published>2026-12-05T12:00:00+09:00</published>
+    <updated>2026-12-05T12:00:00+09:00</updated>
+    <category term="レース関連"/>
+    <summary>カテゴリ：レース関連／掲載日：2026-12-05</summary>
+  </entry>
+  <entry>
+    <title>2026香港国際競走のテレビ・ラジオ中継およびインターネット配信</title>
+    <link href="https://jra.jp/news/202612/120504.html"/>
+    <id>urn:sha1:899c4352d4635ab59f9e80a6bb290979ed0e7cc1</id>
+    <published>2026-12-05T12:00:00+09:00</published>
+    <updated>2026-12-05T12:00:00+09:00</updated>
+    <category term="その他"/>
+    <summary>カテゴリ：その他／掲載日：2026-12-05</summary>
+  </entry>
+  <entry>
+    <title>朝日杯フューチュリティステークススペシャル抽選会【エクセル茨城境】</title>
+    <link href="https://jra.jp/news/202612/120501.html"/>
+    <id>urn:sha1:05a562a51912719da70aa9462f466c217ba0fc4c</id>
+    <published>2026-12-05T12:00:00+09:00</published>
+    <updated>2026-12-05T12:00:00+09:00</updated>
+    <category term="イベント関連"/>
+    <summary>カテゴリ：イベント関連／掲載日：2026-12-05</summary>
+  </entry>
+  <entry>
+    <title>有馬記念当日のスマートエリアのご利用について【エクセル博多】</title>
+    <link href="https://jra.jp/news/202612/120502.html"/>
+    <id>urn:sha1:b6a05066079a483813d700813c44e583905a47e2</id>
+    <published>2026-12-05T12:00:00+09:00</published>
+    <updated>2026-12-05T12:00:00+09:00</updated>
+    <category term="その他"/>
+    <summary>カテゴリ：その他／掲載日：2026-12-05</summary>
+  </entry>
+  <entry>
+    <title>レノファ山口FC選手トークショー【ウインズ小郡】</title>
+    <link href="https://jra.jp/news/202612/120503.html"/>
+    <id>urn:sha1:0860f65e687e568dda2cc3f80e9b3ea9169579b9</id>
+    <published>2026-12-05T12:00:00+09:00</published>
+    <updated>2026-12-05T12:00:00+09:00</updated>
+    <category term="イベント関連"/>
+    <summary>カテゴリ：イベント関連／掲載日：2026-12-05</summary>
+  </entry>
+  <entry>
+    <title>2026香港国際競走の出走予定馬（12月4日（金曜）現在）</title>
+    <link href="https://jra.jp/news/202612/120404.html"/>
+    <id>urn:sha1:2118bb2d6b2ab6ba057292f0a0386b97c4148b9a</id>
+    <published>2026-12-04T12:00:00+09:00</published>
+    <updated>2026-12-04T12:00:00+09:00</updated>
+    <category term="レース関連"/>
+    <summary>カテゴリ：レース関連／掲載日：2026-12-04</summary>
+  </entry>
+  <entry>
+    <title>馬場情報　12月4日（金曜）正午現在</title>
+    <link href="https://jra.jp/keiba/baba/index.html"/>
+    <id>urn:sha1:f54a4b43166388e0e25e891dec264d6cef54a925</id>
+    <published>2026-12-04T12:00:00+09:00</published>
+    <updated>2026-12-04T12:00:00+09:00</updated>
+    <category term="レース関連"/>
+    <summary>カテゴリ：レース関連／掲載日：2026-12-04</summary>
+  </entry>
+  <entry>
+    <title>年末イベント「HAPPY CLIMAX 2026」【ウインズ後楽園】</title>
+    <link href="https://jra.jp/news/202612/120401.html"/>
+    <id>urn:sha1:8a37bc1706ed9e1801ded6e7b4f3e020cfdaac45</id>
+    <published>2026-12-04T12:00:00+09:00</published>
+    <updated>2026-12-04T12:00:00+09:00</updated>
+    <category term="イベント関連"/>
+    <summary>カテゴリ：イベント関連／掲載日：2026-12-04</summary>
+  </entry>
+  <entry>
+    <title>復興応援フェアの開催【ウインズ八代】</title>
+    <link href="https://jra.jp/news/202612/120403.html"/>
+    <id>urn:sha1:643cee6dab66f94e6097cee2aa085337d774e12a</id>
+    <published>2026-12-04T12:00:00+09:00</published>
+    <updated>2026-12-04T12:00:00+09:00</updated>
+    <category term="イベント関連"/>
+    <summary>カテゴリ：イベント関連／掲載日：2026-12-04</summary>
+  </entry>
+  <entry>
+    <title>ウインズ渋谷UMACA大感謝抽選会【ウインズ渋谷】</title>
+    <link href="https://jra.jp/news/202612/120402.html"/>
+    <id>urn:sha1:790448f629c8960b7a069b793494888fa8d5f5c2</id>
+    <published>2026-12-04T12:00:00+09:00</published>
+    <updated>2026-12-04T12:00:00+09:00</updated>
+    <category term="イベント関連"/>
+    <summary>カテゴリ：イベント関連／掲載日：2026-12-04</summary>
+  </entry>
+  <entry>
+    <title>府中警察署　TOKYO交通安全キャンペーン【パークウインズ東京競馬場】</title>
+    <link href="https://jra.jp/news/202612/120305.html"/>
+    <id>urn:sha1:d0bd35f6ac1cd1ee0ee3c284b6c4b39d9da2e0a0</id>
+    <published>2026-12-03T12:00:00+09:00</published>
+    <updated>2026-12-03T12:00:00+09:00</updated>
+    <category term="イベント関連"/>
+    <summary>カテゴリ：イベント関連／掲載日：2026-12-03</summary>
+  </entry>
+  <entry>
+    <title>チャンピオンズカップ（GⅠ）　出走馬の「調教後の馬体重」</title>
+    <link href="https://jra.jp/news/202612/120303.html"/>
+    <id>urn:sha1:dbf5ccc2014761f19a5cccdda9e39b4d3bbf7bf8</id>
+    <published>2026-12-03T12:00:00+09:00</published>
+    <updated>2026-12-03T12:00:00+09:00</updated>
+    <category term="レース関連"/>
+    <summary>カテゴリ：レース関連／掲載日：2026-12-03</summary>
+  </entry>
+  <entry>
+    <title>クイーンズウォークの競走馬登録抹消</title>
+    <link href="https://jra.jp/news/202612/120304.html"/>
+    <id>urn:sha1:db16bb8f051b6cb33b3973c275c7972188a2796e</id>
+    <published>2026-12-03T12:00:00+09:00</published>
+    <updated>2026-12-03T12:00:00+09:00</updated>
+    <category term="レース関連"/>
+    <summary>カテゴリ：レース関連／掲載日：2026-12-03</summary>
+  </entry>
+  <entry>
+    <title>有馬記念ファン投票　第2回中間発表！気になる1位は？</title>
+    <link href="https://jra.jp/news/202612/120302.html"/>
+    <id>urn:sha1:4f1ce0b7a9d1b5a87f8241a6865ee1e2f591ebd1</id>
+    <published>2026-12-03T12:00:00+09:00</published>
+    <updated>2026-12-03T12:00:00+09:00</updated>
+    <category term="レース関連"/>
+    <summary>カテゴリ：レース関連／掲載日：2026-12-03</summary>
+  </entry>
+  <entry>
+    <title>第27回チャンピオンズカップ（GⅠ）枠順確定</title>
+    <link href="https://jra.jp/keiba/g1/cc.html"/>
+    <id>urn:sha1:3ae386904c5dd01081908b8c0698a0bbb115f95e</id>
+    <published>2026-12-03T12:00:00+09:00</published>
+    <updated>2026-12-03T12:00:00+09:00</updated>
+    <category term="レース関連"/>
+    <summary>カテゴリ：レース関連／掲載日：2026-12-03</summary>
+  </entry>
+  <entry>
+    <title>有馬記念キャンペーン【電話・インターネット投票会員向け】</title>
+    <link href="https://jra.jp/special/nenmatsu/"/>
+    <id>urn:sha1:a5406210ba499dfb4610b5180e3cc8778a8b8623</id>
+    <published>2026-12-03T12:00:00+09:00</published>
+    <updated>2026-12-03T12:00:00+09:00</updated>
+    <category term="馬券関連"/>
+    <summary>カテゴリ：馬券関連／掲載日：2026-12-03</summary>
+  </entry>
+  <entry>
+    <title>有馬記念即PAT新規加入キャンペーン【電話・インターネット投票】</title>
+    <link href="https://jra.jp/special/nenmatsu2026_sc/"/>
+    <id>urn:sha1:4cfec2fc63e3944d81ea956df113087c02edec2a</id>
+    <published>2026-12-03T12:00:00+09:00</published>
+    <updated>2026-12-03T12:00:00+09:00</updated>
+    <category term="馬券関連"/>
+    <summary>カテゴリ：馬券関連／掲載日：2026-12-03</summary>
+  </entry>
+  <entry>
+    <title>重賞・オープン特別競走（11月28日から29日）のレーティング</title>
+    <link href="https://jra.jp/news/202612/120301.html"/>
+    <id>urn:sha1:acb71d73f6f520fad343f9a22bafc7ff24e6d03f</id>
+    <published>2026-12-03T12:00:00+09:00</published>
+    <updated>2026-12-03T12:00:00+09:00</updated>
+    <category term="レース関連"/>
+    <summary>カテゴリ：レース関連／掲載日：2026-12-03</summary>
+  </entry>
+  <entry>
+    <title>ライアン・ムーア騎手に短期免許交付</title>
+    <link href="https://jra.jp/news/202612/120201.html"/>
+    <id>urn:sha1:cefcb89ff536fa5ade93dfdd5ac77cc1713aae9b</id>
+    <published>2026-12-02T12:00:00+09:00</published>
+    <updated>2026-12-02T12:00:00+09:00</updated>
+    <category term="レース関連"/>
+    <summary>カテゴリ：レース関連／掲載日：2026-12-02</summary>
+  </entry>
+  <entry>
+    <title>荻野　極騎手が所属変更</title>
+    <link href="https://jra.jp/news/202612/120101.html"/>
+    <id>urn:sha1:cbdf9a84a1af62feb8b219b133845af8c0b2a3ab</id>
+    <published>2026-12-01T12:00:00+09:00</published>
+    <updated>2026-12-01T12:00:00+09:00</updated>
+    <category term="レース関連"/>
+    <summary>カテゴリ：レース関連／掲載日：2026-12-01</summary>
+  </entry>
+</feed>
