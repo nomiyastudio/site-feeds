@@ -4,7 +4,15 @@
   <subtitle>Museが自動生成した非公式フィード（複数サイトのまとめ）</subtitle>
   <link href="https://nomiyastudio.github.io/site-feeds/"/>
   <id>urn:site-patrol:combined</id>
-  <updated>2026-12-06T12:00:00+09:00</updated>
+  <updated>2026-12-07T11:57:54+09:00</updated>
+  <entry>
+    <title>【テスト】テスト配信 2026-12-07 11:57</title>
+    <link href="https://nomiyastudio.github.io/site-feeds/"/>
+    <id>urn:sha1:21ea5f28ecbf4782a50f06c1c3ae0ed8dd173d0d</id>
+    <published>2026-12-07T11:57:54+09:00</published>
+    <updated>2026-12-07T11:57:54+09:00</updated>
+    <summary>出典：テスト／掲載日：2026-12-07</summary>
+  </entry>
   <entry>
     <title>【ガルクラLIVE】『ガールズバンドクライ THE MOVIE』ガルクラパートナーズ集会 in CLUB CITTA'</title>
     <link href="https://girls-band-cry.com/live/post-27.html"/>

@@ -4,7 +4,15 @@
   <subtitle>Museが自動生成した非公式フィード（にじさんじ公式・PASH!+・インサイド）</subtitle>
   <link href="https://nomiyastudio.github.io/site-feeds/"/>
   <id>urn:site-patrol:nijisanji</id>
-  <updated>2026-12-06T12:00:00+09:00</updated>
+  <updated>2026-12-07T11:57:54+09:00</updated>
+  <entry>
+    <title>【テスト】テスト配信 2026-12-07 11:57</title>
+    <link href="https://nomiyastudio.github.io/site-feeds/"/>
+    <id>urn:sha1:9c4dc7adb8d9317578428e3089cc9bd0a5e57195</id>
+    <published>2026-12-07T11:57:54+09:00</published>
+    <updated>2026-12-07T11:57:54+09:00</updated>
+    <summary>出典：テスト／掲載日：2026-12-07</summary>
+  </entry>
   <entry>
     <title>【PASH!+】【にじさんじ】月ノ美兎や加賀美ハヤト、叶に一橋綾人など参加！ 「にじさんじ学院24時 最強クラス決定戦 IN 体育祭」が12月31日に放送決定【にじさんじ学院24時】</title>
     <link href="https://www.pashplus.jp/other_content/506153/"/>
