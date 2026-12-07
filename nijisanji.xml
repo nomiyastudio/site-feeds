@@ -4,7 +4,15 @@
   <subtitle>Museが自動生成した非公式フィード（にじさんじ公式・PASH!+・インサイド）</subtitle>
   <link href="https://nomiyastudio.github.io/site-feeds/"/>
   <id>urn:site-patrol:nijisanji</id>
-  <updated>2026-12-07T17:58:03+09:00</updated>
+  <updated>2026-12-07T19:58:00+09:00</updated>
+  <entry>
+    <title>【テスト】テスト配信 2026-12-07 19:58</title>
+    <link href="https://nomiyastudio.github.io/site-feeds/"/>
+    <id>urn:sha1:24cad701f4877c31108e0945802608f378f2f1c0</id>
+    <published>2026-12-07T19:58:00+09:00</published>
+    <updated>2026-12-07T19:58:00+09:00</updated>
+    <summary>出典：テスト／掲載日：2026-12-07</summary>
+  </entry>
   <entry>
     <title>【テスト】テスト配信 2026-12-07 17:58</title>
     <link href="https://nomiyastudio.github.io/site-feeds/"/>
@@ -28,6 +36,42 @@
     <published>2026-12-07T13:57:57+09:00</published>
     <updated>2026-12-07T13:57:57+09:00</updated>
     <summary>出典：テスト／掲載日：2026-12-07</summary>
+  </entry>
+  <entry>
+    <title>【にじさんじ公式】「フレン・E・ルスタリオ 1st LIVE “smilE” 〜帝国からハッピーをおとどけ〜」グッズがにじさんじオフィシャルストアにて2026年12月8日(火)18時から事前販売開始！</title>
+    <link href="https://www.nijisanji.jp/news/9y_3lp37stij"/>
+    <id>urn:sha1:496e36ca58744f33b349efd035edb167642d7c3d</id>
+    <published>2026-12-07T12:00:00+09:00</published>
+    <updated>2026-12-07T12:00:00+09:00</updated>
+    <category term="グッズ"/>
+    <summary>カテゴリ：グッズ／出典：にじさんじ公式／掲載日：2026-12-07</summary>
+  </entry>
+  <entry>
+    <title>【にじさんじ公式】【にじさんじ】「Happiness Gifts ～ウィンターデート2026～」グッズの発売を記念して、フラッシュプリント広告を2026年12月7日(月)より掲出開始！</title>
+    <link href="https://www.nijisanji.jp/news/esr11taf8"/>
+    <id>urn:sha1:89a3fa0a71e084d1700c507adf57a9016230dd20</id>
+    <published>2026-12-07T12:00:00+09:00</published>
+    <updated>2026-12-07T12:00:00+09:00</updated>
+    <category term="その他"/>
+    <summary>カテゴリ：その他／出典：にじさんじ公式／掲載日：2026-12-07</summary>
+  </entry>
+  <entry>
+    <title>【PASH!+】【にじさんじ】キービジュアルをスペシャルフレームであしらったアクリルスタンドは必見！ 「フレン・E・ルスタリオ 1st LIVE “smilE” ～帝国からハッピーをおとどけ～」グッズが登場</title>
+    <link href="https://www.pashplus.jp/goods/506284/"/>
+    <id>urn:sha1:34e5fd732803cd584c5bc2d0169161b288d7d790</id>
+    <published>2026-12-07T12:00:00+09:00</published>
+    <updated>2026-12-07T12:00:00+09:00</updated>
+    <category term="グッズ"/>
+    <summary>カテゴリ：グッズ／出典：PASH!+／掲載日：2026-12-07</summary>
+  </entry>
+  <entry>
+    <title>【PASH!+】【にじさんじ】「Happiness Gifts ～ウィンターデート2026～」グッズ発売記念のフラッシュプリント広告が展開！ フラッシュ撮影で変化する背景に注目</title>
+    <link href="https://www.pashplus.jp/other_content/506268/"/>
+    <id>urn:sha1:7f39e563b4ad7497cb944895dbb5529a91680636</id>
+    <published>2026-12-07T12:00:00+09:00</published>
+    <updated>2026-12-07T12:00:00+09:00</updated>
+    <category term="その他"/>
+    <summary>カテゴリ：その他／出典：PASH!+／掲載日：2026-12-07</summary>
   </entry>
   <entry>
     <title>【テスト】テスト配信 2026-12-07 11:57</title>
