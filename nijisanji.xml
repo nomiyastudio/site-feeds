@@ -4,7 +4,15 @@
   <subtitle>Museが自動生成した非公式フィード（にじさんじ公式・PASH!+・インサイド）</subtitle>
   <link href="https://nomiyastudio.github.io/site-feeds/"/>
   <id>urn:site-patrol:nijisanji</id>
-  <updated>2026-12-07T15:57:57+09:00</updated>
+  <updated>2026-12-07T17:58:03+09:00</updated>
+  <entry>
+    <title>【テスト】テスト配信 2026-12-07 17:58</title>
+    <link href="https://nomiyastudio.github.io/site-feeds/"/>
+    <id>urn:sha1:4c8b0a4d61e52259bdfecb575aec244976454ab5</id>
+    <published>2026-12-07T17:58:03+09:00</published>
+    <updated>2026-12-07T17:58:03+09:00</updated>
+    <summary>出典：テスト／掲載日：2026-12-07</summary>
+  </entry>
   <entry>
     <title>【テスト】テスト配信 2026-12-07 15:57</title>
     <link href="https://nomiyastudio.github.io/site-feeds/"/>
