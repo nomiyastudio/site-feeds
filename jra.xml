@@ -4,7 +4,16 @@
   <subtitle>Museが自動生成した非公式フィード</subtitle>
   <link href="https://jra.jp/news/index.html"/>
   <id>urn:site-patrol:jra-news</id>
-  <updated>2026-12-07T11:57:54+09:00</updated>
+  <updated>2026-12-07T12:00:00+09:00</updated>
+  <entry>
+    <title>2026年阪神ジュベナイルフィリーズ（GⅠ）プレレーティング</title>
+    <link href="https://jra.jp/datafile/ranking/g1/2026/hjf.html"/>
+    <id>urn:sha1:5f73e1d73eeeeee5bffe64286de66f9b847af641</id>
+    <published>2026-12-07T12:00:00+09:00</published>
+    <updated>2026-12-07T12:00:00+09:00</updated>
+    <category term="レース関連"/>
+    <summary>カテゴリ：レース関連／掲載日：2026-12-07</summary>
+  </entry>
   <entry>
     <title>【テスト配信】2026-12-07 11:57</title>
     <link href="https://nomiyastudio.github.io/site-feeds/"/>
