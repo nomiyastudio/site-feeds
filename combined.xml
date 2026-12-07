@@ -4,7 +4,15 @@
   <subtitle>Museが自動生成した非公式フィード（複数サイトのまとめ）</subtitle>
   <link href="https://nomiyastudio.github.io/site-feeds/"/>
   <id>urn:site-patrol:combined</id>
-  <updated>2026-12-07T17:58:03+09:00</updated>
+  <updated>2026-12-07T19:58:00+09:00</updated>
+  <entry>
+    <title>【テスト】テスト配信 2026-12-07 19:58</title>
+    <link href="https://nomiyastudio.github.io/site-feeds/"/>
+    <id>urn:sha1:02cb2e63051d36fd920d828bfc5e347028bfd5dd</id>
+    <published>2026-12-07T19:58:00+09:00</published>
+    <updated>2026-12-07T19:58:00+09:00</updated>
+    <summary>出典：テスト／掲載日：2026-12-07</summary>
+  </entry>
   <entry>
     <title>【テスト】テスト配信 2026-12-07 17:58</title>
     <link href="https://nomiyastudio.github.io/site-feeds/"/>
