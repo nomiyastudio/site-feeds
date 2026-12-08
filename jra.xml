@@ -4,7 +4,16 @@
   <subtitle>Museが自動生成した非公式フィード</subtitle>
   <link href="https://jra.jp/news/index.html"/>
   <id>urn:site-patrol:jra-news</id>
-  <updated>2026-12-07T23:58:18+09:00</updated>
+  <updated>2026-12-08T12:00:00+09:00</updated>
+  <entry>
+    <title>「2026ロンジン・インターナショナル・ジョッキーズ・チャンピオンシップ」C.ルメール騎手の騎乗馬の決定</title>
+    <link href="https://jra.jp/news/202612/120802.html"/>
+    <id>urn:sha1:6f3b571c4f09230862fe58a0240bdd1db9c3db18</id>
+    <published>2026-12-08T12:00:00+09:00</published>
+    <updated>2026-12-08T12:00:00+09:00</updated>
+    <category term="レース関連"/>
+    <summary>カテゴリ：レース関連／掲載日：2026-12-08</summary>
+  </entry>
   <entry>
     <title>【テスト配信】2026-12-07 23:58</title>
     <link href="https://nomiyastudio.github.io/site-feeds/"/>
