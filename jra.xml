@@ -4,7 +4,16 @@
   <subtitle>Museが自動生成した非公式フィード</subtitle>
   <link href="https://jra.jp/news/index.html"/>
   <id>urn:site-patrol:jra-news</id>
-  <updated>2026-12-08T12:00:00+09:00</updated>
+  <updated>2026-12-09T12:00:00+09:00</updated>
+  <entry>
+    <title>【ネット馬券購入】年末年始の発売および決済スケジュールのお知らせ</title>
+    <link href="https://jra.jp/news/202612/120902.html"/>
+    <id>urn:sha1:0c1938a34b165ecbc8ab26007823a68e26b68aa7</id>
+    <published>2026-12-09T12:00:00+09:00</published>
+    <updated>2026-12-09T12:00:00+09:00</updated>
+    <category term="馬券関連"/>
+    <summary>カテゴリ：馬券関連／掲載日：2026-12-09</summary>
+  </entry>
   <entry>
     <title>B.LEAGUE・千葉ジェッツのホームゲームへ冠協賛のお知らせ【中山競馬場】</title>
     <link href="https://jra.jp/news/202612/120801.html"/>
