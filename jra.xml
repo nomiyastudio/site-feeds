@@ -6,6 +6,60 @@
   <id>urn:site-patrol:jra-news</id>
   <updated>2026-12-10T12:00:00+09:00</updated>
   <entry>
+    <title>2026香港国際競走　JRA所属馬の近況（12月10日（木曜））</title>
+    <link href="https://jra.jp/news/202612/121014.html"/>
+    <id>urn:sha1:117e91d0873f31345d40868e241254a39e32bff2</id>
+    <published>2026-12-10T12:00:00+09:00</published>
+    <updated>2026-12-10T12:00:00+09:00</updated>
+    <category term="レース関連"/>
+    <summary>カテゴリ：レース関連／掲載日：2026-12-10</summary>
+  </entry>
+  <entry>
+    <title>2026香港国際競走の出馬表</title>
+    <link href="https://jra.jp/news/202612/121011.html"/>
+    <id>urn:sha1:d9adef3fa3b4dd927d7dc2fc8461e0b040047d89</id>
+    <published>2026-12-10T12:00:00+09:00</published>
+    <updated>2026-12-10T12:00:00+09:00</updated>
+    <category term="レース関連"/>
+    <summary>カテゴリ：レース関連／掲載日：2026-12-10</summary>
+  </entry>
+  <entry>
+    <title>香港ヴァーズ（G1）の出馬表が確定</title>
+    <link href="https://jra.jp/news/202612/121013.html"/>
+    <id>urn:sha1:fc6c3143f74a8e1f81fd02af02f5426bfe17082f</id>
+    <published>2026-12-10T12:00:00+09:00</published>
+    <updated>2026-12-10T12:00:00+09:00</updated>
+    <category term="レース関連"/>
+    <summary>カテゴリ：レース関連／掲載日：2026-12-10</summary>
+  </entry>
+  <entry>
+    <title>2027年開催競馬場入場料金</title>
+    <link href="https://jra.jp/news/202612/121003.html"/>
+    <id>urn:sha1:d889f83d03c7d3dff5ac1df3435d0573a181db50</id>
+    <published>2026-12-10T12:00:00+09:00</published>
+    <updated>2026-12-10T12:00:00+09:00</updated>
+    <category term="その他"/>
+    <summary>カテゴリ：その他／掲載日：2026-12-10</summary>
+  </entry>
+  <entry>
+    <title>2027年競馬場指定席料金</title>
+    <link href="https://jra.jp/news/202612/121004.html"/>
+    <id>urn:sha1:e9f0f3624c5e1454718dc07e466003c01f3fabae</id>
+    <published>2026-12-10T12:00:00+09:00</published>
+    <updated>2026-12-10T12:00:00+09:00</updated>
+    <category term="その他"/>
+    <summary>カテゴリ：その他／掲載日：2026-12-10</summary>
+  </entry>
+  <entry>
+    <title>阪神ジュベナイルフィリーズ（GⅠ）　出走馬の「調教後の馬体重」</title>
+    <link href="https://jra.jp/news/202612/121009.html"/>
+    <id>urn:sha1:f7bedd2958fba4473e061d94ae62efc7787db4a5</id>
+    <published>2026-12-10T12:00:00+09:00</published>
+    <updated>2026-12-10T12:00:00+09:00</updated>
+    <category term="レース関連"/>
+    <summary>カテゴリ：レース関連／掲載日：2026-12-10</summary>
+  </entry>
+  <entry>
     <title>ウィルソンテソーロの競走馬登録抹消</title>
     <link href="https://jra.jp/news/202612/121012.html"/>
     <id>urn:sha1:d89ea76a68aa9d4edf8531fb2172b8a74681fe0a</id>
@@ -400,59 +454,5 @@
     <updated>2026-12-03T12:00:00+09:00</updated>
     <category term="レース関連"/>
     <summary>カテゴリ：レース関連／掲載日：2026-12-03</summary>
-  </entry>
-  <entry>
-    <title>第27回チャンピオンズカップ（GⅠ）枠順確定</title>
-    <link href="https://jra.jp/keiba/g1/cc.html"/>
-    <id>urn:sha1:3ae386904c5dd01081908b8c0698a0bbb115f95e</id>
-    <published>2026-12-03T12:00:00+09:00</published>
-    <updated>2026-12-03T12:00:00+09:00</updated>
-    <category term="レース関連"/>
-    <summary>カテゴリ：レース関連／掲載日：2026-12-03</summary>
-  </entry>
-  <entry>
-    <title>有馬記念キャンペーン【電話・インターネット投票会員向け】</title>
-    <link href="https://sp.jra.jp/special/nenmatsu/"/>
-    <id>urn:sha1:a5406210ba499dfb4610b5180e3cc8778a8b8623</id>
-    <published>2026-12-03T12:00:00+09:00</published>
-    <updated>2026-12-03T12:00:00+09:00</updated>
-    <category term="馬券関連"/>
-    <summary>カテゴリ：馬券関連／掲載日：2026-12-03</summary>
-  </entry>
-  <entry>
-    <title>有馬記念即PAT新規加入キャンペーン【電話・インターネット投票】</title>
-    <link href="https://sp.jra.jp/special/nenmatsu2026_sc/"/>
-    <id>urn:sha1:4cfec2fc63e3944d81ea956df113087c02edec2a</id>
-    <published>2026-12-03T12:00:00+09:00</published>
-    <updated>2026-12-03T12:00:00+09:00</updated>
-    <category term="馬券関連"/>
-    <summary>カテゴリ：馬券関連／掲載日：2026-12-03</summary>
-  </entry>
-  <entry>
-    <title>重賞・オープン特別競走（11月28日から29日）のレーティング</title>
-    <link href="https://jra.jp/news/202612/120301.html"/>
-    <id>urn:sha1:acb71d73f6f520fad343f9a22bafc7ff24e6d03f</id>
-    <published>2026-12-03T12:00:00+09:00</published>
-    <updated>2026-12-03T12:00:00+09:00</updated>
-    <category term="レース関連"/>
-    <summary>カテゴリ：レース関連／掲載日：2026-12-03</summary>
-  </entry>
-  <entry>
-    <title>ライアン・ムーア騎手に短期免許交付</title>
-    <link href="https://jra.jp/news/202612/120201.html"/>
-    <id>urn:sha1:cefcb89ff536fa5ade93dfdd5ac77cc1713aae9b</id>
-    <published>2026-12-02T12:00:00+09:00</published>
-    <updated>2026-12-02T12:00:00+09:00</updated>
-    <category term="レース関連"/>
-    <summary>カテゴリ：レース関連／掲載日：2026-12-02</summary>
-  </entry>
-  <entry>
-    <title>荻野　極騎手が所属変更</title>
-    <link href="https://jra.jp/news/202612/120101.html"/>
-    <id>urn:sha1:cbdf9a84a1af62feb8b219b133845af8c0b2a3ab</id>
-    <published>2026-12-01T12:00:00+09:00</published>
-    <updated>2026-12-01T12:00:00+09:00</updated>
-    <category term="レース関連"/>
-    <summary>カテゴリ：レース関連／掲載日：2026-12-01</summary>
   </entry>
 </feed>
