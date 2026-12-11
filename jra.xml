@@ -4,7 +4,16 @@
   <subtitle>Museが自動生成した非公式フィード</subtitle>
   <link href="https://jra.jp/news/index.html"/>
   <id>urn:site-patrol:jra-news</id>
-  <updated>2026-12-03T12:00:00+09:00</updated>
+  <updated>2026-12-11T12:00:00+09:00</updated>
+  <entry>
+    <title>第78回阪神ジュベナイルフィリーズ（GⅠ）枠順確定</title>
+    <link href="https://jra.jp/keiba/g1/hjf.html"/>
+    <id>urn:sha1:21e3672147cd63715d680385d1a02ab7258c4c3a</id>
+    <published>2026-12-11T12:00:00+09:00</published>
+    <updated>2026-12-11T12:00:00+09:00</updated>
+    <category term="レース関連"/>
+    <summary>カテゴリ：レース関連／掲載日：2026-12-11</summary>
+  </entry>
   <entry>
     <title>第27回チャンピオンズカップ（GⅠ）枠順確定</title>
     <link href="https://jra.jp/keiba/g1/cc.html"/>
