@@ -4,7 +4,15 @@
   <subtitle>Museが自動生成した非公式フィード（複数サイトのまとめ）</subtitle>
   <link href="https://nomiyastudio.github.io/site-feeds/"/>
   <id>urn:site-patrol:combined</id>
-  <updated>2026-12-07T23:58:18+09:00</updated>
+  <updated>2026-12-12T12:00:00+09:00</updated>
+  <entry>
+    <title>【ひまわりの郷】主催・共催事業予定一覧（2026/12/6～2027/2/11）</title>
+    <link href="https://himawari-sato.com/info/20261212"/>
+    <id>urn:sha1:f10011d55ae00dc554e255e595983f620af26af3</id>
+    <published>2026-12-12T12:00:00+09:00</published>
+    <updated>2026-12-12T12:00:00+09:00</updated>
+    <summary>出典：ひまわりの郷／掲載日：2026-12-12</summary>
+  </entry>
   <entry>
     <title>【テスト】テスト配信 2026-12-07 23:58</title>
     <link href="https://nomiyastudio.github.io/site-feeds/"/>
