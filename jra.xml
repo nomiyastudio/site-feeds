@@ -4,7 +4,34 @@
   <subtitle>Museが自動生成した非公式フィード</subtitle>
   <link href="https://jra.jp/news/index.html"/>
   <id>urn:site-patrol:jra-news</id>
-  <updated>2026-12-11T12:00:00+09:00</updated>
+  <updated>2026-12-12T12:00:00+09:00</updated>
+  <entry>
+    <title>営業時間および発売・払戻時間変更のお知らせ【ウインズ姫路】</title>
+    <link href="https://jra.jp/news/202612/121202.html"/>
+    <id>urn:sha1:5ad1fa3eb9d8066befe2816e7dabe9fd93f546de</id>
+    <published>2026-12-12T12:00:00+09:00</published>
+    <updated>2026-12-12T12:00:00+09:00</updated>
+    <category term="その他"/>
+    <summary>カテゴリ：その他／掲載日：2026-12-12</summary>
+  </entry>
+  <entry>
+    <title>ホープフルステークス（GⅠ）ゆうちゃみさんトークショーイベント【ウインズ汐留】</title>
+    <link href="https://jra.jp/news/202612/121203.html"/>
+    <id>urn:sha1:e198c39353ae212f3b03b0d8646628ce3dc4ce57</id>
+    <published>2026-12-12T12:00:00+09:00</published>
+    <updated>2026-12-12T12:00:00+09:00</updated>
+    <category term="イベント関連"/>
+    <summary>カテゴリ：イベント関連／掲載日：2026-12-12</summary>
+  </entry>
+  <entry>
+    <title>スペシャルサンクスフェスタ2026！【パークウインズ東京競馬場】</title>
+    <link href="https://jra.jp/news/202612/121204.html"/>
+    <id>urn:sha1:8f3ffcb95316f58e85a09c935f4f06703bebd858</id>
+    <published>2026-12-12T12:00:00+09:00</published>
+    <updated>2026-12-12T12:00:00+09:00</updated>
+    <category term="イベント関連"/>
+    <summary>カテゴリ：イベント関連／掲載日：2026-12-12</summary>
+  </entry>
   <entry>
     <title>有馬記念（GⅠ）当日の中山競馬場のご利用方法</title>
     <link href="https://jra.jp/news/202612/121102.html"/>
