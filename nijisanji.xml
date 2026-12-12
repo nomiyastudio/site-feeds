@@ -4,7 +4,25 @@
   <subtitle>Museが自動生成した非公式フィード（にじさんじ公式・PASH!+・インサイド）</subtitle>
   <link href="https://nomiyastudio.github.io/site-feeds/"/>
   <id>urn:site-patrol:nijisanji</id>
-  <updated>2026-12-10T12:00:00+09:00</updated>
+  <updated>2026-12-12T12:00:00+09:00</updated>
+  <entry>
+    <title>【PASH!+】【にじさんじ】月ノ美兎や不破湊、イブラヒムなどライバー23名が登場！ クリスマスムードを盛り上げるホリデーシーズン企画『にじサンタを探せ』が開催</title>
+    <link href="https://www.pashplus.jp/event/507108/"/>
+    <id>urn:sha1:1e33414f1b829ca7c1156f0e5918fe0dfa5e7e30</id>
+    <published>2026-12-12T12:00:00+09:00</published>
+    <updated>2026-12-12T12:00:00+09:00</updated>
+    <category term="イベント"/>
+    <summary>カテゴリ：イベント／出典：PASH!+／掲載日：2026-12-12</summary>
+  </entry>
+  <entry>
+    <title>【にじさんじ公式】にじさんじがホリデーシーズンを彩る！【#にじサンタを探せ】今年は「カラーハンティング」なクリスマス！東京・渋谷を舞台に2026年12月12日(土)より屋外広告掲出開始！</title>
+    <link href="https://www.nijisanji.jp/news/3op_veknt_l"/>
+    <id>urn:sha1:b4961fa36f5eac0acf070b9f8f993e2b809c526e</id>
+    <published>2026-12-12T12:00:00+09:00</published>
+    <updated>2026-12-12T12:00:00+09:00</updated>
+    <category term="その他"/>
+    <summary>カテゴリ：その他／出典：にじさんじ公式／掲載日：2026-12-12</summary>
+  </entry>
   <entry>
     <title>【PASH!+】【にじさんじ】叶と葛葉のビッグフォトタオルやうちわキャッチショルダーなどをラインナップ！ 「ChroNoiR 2nd Live “Twin King’s Gambit”」グッズが事前販売決定</title>
     <link href="https://www.pashplus.jp/goods/506846/"/>
