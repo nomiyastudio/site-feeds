@@ -4,7 +4,16 @@
   <subtitle>Museが自動生成した非公式フィード</subtitle>
   <link href="https://jra.jp/news/index.html"/>
   <id>urn:site-patrol:jra-news</id>
-  <updated>2026-12-12T12:00:00+09:00</updated>
+  <updated>2026-12-13T12:00:00+09:00</updated>
+  <entry>
+    <title>豪華抽選会などイベント盛りだくさん！午年最後は京都競馬場で締めくくろう！【パークウインズ京都競馬場】（PDF）</title>
+    <link href="https://jra.jp/news/202612/pdf/121306.pdf"/>
+    <id>urn:sha1:726eb5c5f8997ab8ed4279bc9f265a7d91c823e0</id>
+    <published>2026-12-13T12:00:00+09:00</published>
+    <updated>2026-12-13T12:00:00+09:00</updated>
+    <category term="イベント関連"/>
+    <summary>カテゴリ：イベント関連／掲載日：2026-12-13</summary>
+  </entry>
   <entry>
     <title>開催競馬場・今日の出来事、明日の取消・変更等（12月12日（土曜））</title>
     <link href="https://jra.jp/news/202612/121206.html"/>
