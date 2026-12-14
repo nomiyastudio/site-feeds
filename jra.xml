@@ -4,7 +4,34 @@
   <subtitle>Museが自動生成した非公式フィード</subtitle>
   <link href="https://jra.jp/news/index.html"/>
   <id>urn:site-patrol:jra-news</id>
-  <updated>2026-12-13T12:00:00+09:00</updated>
+  <updated>2026-12-14T12:00:00+09:00</updated>
+  <entry>
+    <title>2026ヤングジョッキーズシリーズ ファイナルラウンド川崎の騎乗馬が決定</title>
+    <link href="https://jra.jp/news/202612/121402.html"/>
+    <id>urn:sha1:9338b921bac6396336e69d241b8b11772360b162</id>
+    <published>2026-12-14T12:00:00+09:00</published>
+    <updated>2026-12-14T12:00:00+09:00</updated>
+    <category term="レース関連"/>
+    <summary>カテゴリ：レース関連／掲載日：2026-12-14</summary>
+  </entry>
+  <entry>
+    <title>『ザ・ロイヤルファミリー』コラボ動画「ぬい有馬」公開</title>
+    <link href="https://jra.jp/news/202612/121401.html"/>
+    <id>urn:sha1:3551e3592a5f3b3d20310881bb874eeeaadfde65</id>
+    <published>2026-12-14T12:00:00+09:00</published>
+    <updated>2026-12-14T12:00:00+09:00</updated>
+    <category term="その他"/>
+    <summary>カテゴリ：その他／掲載日：2026-12-14</summary>
+  </entry>
+  <entry>
+    <title>第78回朝日杯フューチュリティステークス（GⅠ）プレレーティング</title>
+    <link href="https://jra.jp/datafile/ranking/g1/2026/afs.html"/>
+    <id>urn:sha1:9c6d2a28d3e9b6efdbb255c9396397c5a8ee5fdd</id>
+    <published>2026-12-14T12:00:00+09:00</published>
+    <updated>2026-12-14T12:00:00+09:00</updated>
+    <category term="レース関連"/>
+    <summary>カテゴリ：レース関連／掲載日：2026-12-14</summary>
+  </entry>
   <entry>
     <title>開催競馬場・今日の出来事（12月13日（日曜））</title>
     <link href="https://jra.jp/news/202612/121307.html"/>
