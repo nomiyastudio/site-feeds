@@ -4,7 +4,16 @@
   <subtitle>Museが自動生成した非公式フィード</subtitle>
   <link href="https://jra.jp/news/index.html"/>
   <id>urn:site-patrol:jra-news</id>
-  <updated>2026-12-14T12:00:00+09:00</updated>
+  <updated>2026-12-15T12:00:00+09:00</updated>
+  <entry>
+    <title>有馬記念（GⅠ）外国馬情報 調教状況・関係者コメント（12月15日（火曜））</title>
+    <link href="https://jra.jp/news/202612/121502.html"/>
+    <id>urn:sha1:6697af87d3cfe13932e4bc8578403b60149f81db</id>
+    <published>2026-12-15T12:00:00+09:00</published>
+    <updated>2026-12-15T12:00:00+09:00</updated>
+    <category term="レース関連"/>
+    <summary>カテゴリ：レース関連／掲載日：2026-12-15</summary>
+  </entry>
   <entry>
     <title>2026ヤングジョッキーズシリーズ ファイナルラウンド川崎の騎乗馬が決定</title>
     <link href="https://jra.jp/news/202612/121402.html"/>
