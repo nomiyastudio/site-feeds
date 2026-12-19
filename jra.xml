@@ -4,7 +4,25 @@
   <subtitle>Museが自動生成した非公式フィード</subtitle>
   <link href="https://jra.jp/news/index.html"/>
   <id>urn:site-patrol:jra-news</id>
-  <updated>2026-12-18T12:00:00+09:00</updated>
+  <updated>2026-12-19T12:00:00+09:00</updated>
+  <entry>
+    <title>2027年実施イベントのお知らせ【美浦トレーニング・センター】</title>
+    <link href="https://jra.jp/news/202612/121902.html"/>
+    <id>urn:sha1:83fb6557606b0134e27f1b5519da1bb5cb420ee2</id>
+    <published>2026-12-19T12:00:00+09:00</published>
+    <updated>2026-12-19T12:00:00+09:00</updated>
+    <category term="イベント関連"/>
+    <summary>カテゴリ：イベント関連／掲載日：2026-12-19</summary>
+  </entry>
+  <entry>
+    <title>有馬記念前日抽選会【ウインズ小郡】</title>
+    <link href="https://jra.jp/news/202612/121903.html"/>
+    <id>urn:sha1:fa3511c0e6b7798042762f932caa60d12195490e</id>
+    <published>2026-12-19T12:00:00+09:00</published>
+    <updated>2026-12-19T12:00:00+09:00</updated>
+    <category term="イベント関連"/>
+    <summary>カテゴリ：イベント関連／掲載日：2026-12-19</summary>
+  </entry>
   <entry>
     <title>セキトバイーストのの競走馬登録抹消</title>
     <link href="https://jra.jp/news/202612/121805.html"/>
