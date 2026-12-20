@@ -4,7 +4,16 @@
   <subtitle>Museが自動生成した非公式フィード</subtitle>
   <link href="https://jra.jp/news/index.html"/>
   <id>urn:site-patrol:jra-news</id>
-  <updated>2026-12-19T12:00:00+09:00</updated>
+  <updated>2026-12-20T12:00:00+09:00</updated>
+  <entry>
+    <title>美浦トレーニング・センター施設見学ツアーを実施！</title>
+    <link href="https://jra.jp/news/202612/122002.html"/>
+    <id>urn:sha1:0595ffaa50a8eb737fbb938e76e984a7a81a9a22</id>
+    <published>2026-12-20T12:00:00+09:00</published>
+    <updated>2026-12-20T12:00:00+09:00</updated>
+    <category term="イベント関連"/>
+    <summary>カテゴリ：イベント関連／掲載日：2026-12-20</summary>
+  </entry>
   <entry>
     <title>2026ヤングジョッキーズシリーズ チャンピオンが決定！</title>
     <link href="https://jra.jp/news/202612/121908.html"/>
