@@ -4,7 +4,88 @@
   <subtitle>Museが自動生成した非公式フィード</subtitle>
   <link href="https://jra.jp/news/index.html"/>
   <id>urn:site-patrol:jra-news</id>
-  <updated>2026-12-20T12:00:00+09:00</updated>
+  <updated>2026-12-21T12:00:00+09:00</updated>
+  <entry>
+    <title>UMACAポイントお年玉ボーナスの実施</title>
+    <link href="https://jra.jp/news/202612/122102.html"/>
+    <id>urn:sha1:e28565fc50bfb249ad34eb2af131018ae364f139</id>
+    <published>2026-12-21T12:00:00+09:00</published>
+    <updated>2026-12-21T12:00:00+09:00</updated>
+    <category term="馬券関連"/>
+    <summary>カテゴリ：馬券関連／掲載日：2026-12-21</summary>
+  </entry>
+  <entry>
+    <title>騎手3名の引退</title>
+    <link href="https://jra.jp/news/202612/122104.html"/>
+    <id>urn:sha1:0d3b856a57d03df8dfa3fa7ca6fa1f16a329606b</id>
+    <published>2026-12-21T12:00:00+09:00</published>
+    <updated>2026-12-21T12:00:00+09:00</updated>
+    <category term="レース関連"/>
+    <summary>カテゴリ：レース関連／掲載日：2026-12-21</summary>
+  </entry>
+  <entry>
+    <title>2027年3月1日（月曜）付け新規開業調教師</title>
+    <link href="https://jra.jp/news/202612/122105.html"/>
+    <id>urn:sha1:4434a9b2f60b686d619ecb3449da6cd4f255b615</id>
+    <published>2026-12-21T12:00:00+09:00</published>
+    <updated>2026-12-21T12:00:00+09:00</updated>
+    <category term="レース関連"/>
+    <summary>カテゴリ：レース関連／掲載日：2026-12-21</summary>
+  </entry>
+  <entry>
+    <title>第71回有馬記念（GⅠ）プレレーティング</title>
+    <link href="https://jra.jp/datafile/ranking/g1/2026/arima.html"/>
+    <id>urn:sha1:29f60e05c8a32146f6b721bd3bdfb9d5798ddfbf</id>
+    <published>2026-12-21T12:00:00+09:00</published>
+    <updated>2026-12-21T12:00:00+09:00</updated>
+    <category term="レース関連"/>
+    <summary>カテゴリ：レース関連／掲載日：2026-12-21</summary>
+  </entry>
+  <entry>
+    <title>第43回ホープフルステークス（GⅠ）プレレーティング</title>
+    <link href="https://jra.jp/datafile/ranking/g1/2026/hopeful.html"/>
+    <id>urn:sha1:9a13d561d67b8171d708fc4459a14e8edab577d4</id>
+    <published>2026-12-21T12:00:00+09:00</published>
+    <updated>2026-12-21T12:00:00+09:00</updated>
+    <category term="レース関連"/>
+    <summary>カテゴリ：レース関連／掲載日：2026-12-21</summary>
+  </entry>
+  <entry>
+    <title>有馬記念（GⅠ）外国馬情報 調教状況・関係者コメント（12月21日（月曜））</title>
+    <link href="https://jra.jp/news/202612/122107.html"/>
+    <id>urn:sha1:694275c638dc39acd77ba4fd7aab6ef35f4e7be4</id>
+    <published>2026-12-21T12:00:00+09:00</published>
+    <updated>2026-12-21T12:00:00+09:00</updated>
+    <category term="レース関連"/>
+    <summary>カテゴリ：レース関連／掲載日：2026-12-21</summary>
+  </entry>
+  <entry>
+    <title>12月27日（日曜）は有馬記念（GⅠ）特別版レーシングプログラムを発行いたします</title>
+    <link href="https://jra.jp/news/202612/122101.html"/>
+    <id>urn:sha1:d8560b10ac93fd41d72994df807d3355fb5fbbf8</id>
+    <published>2026-12-21T12:00:00+09:00</published>
+    <updated>2026-12-21T12:00:00+09:00</updated>
+    <category term="イベント関連"/>
+    <summary>カテゴリ：イベント関連／掲載日：2026-12-21</summary>
+  </entry>
+  <entry>
+    <title>12月26日（土曜）はオジュウチョウサン顕彰馬選定記念特別版レーシングプログラムを発行いたします</title>
+    <link href="https://jra.jp/news/202612/122103.html"/>
+    <id>urn:sha1:c17a38898b61675f760d13d5f690e581f8bf29a8</id>
+    <published>2026-12-21T12:00:00+09:00</published>
+    <updated>2026-12-21T12:00:00+09:00</updated>
+    <category term="イベント関連"/>
+    <summary>カテゴリ：イベント関連／掲載日：2026-12-21</summary>
+  </entry>
+  <entry>
+    <title>4階A指定席がUMACAエリアとしてリニューアルオープンします【小倉競馬場】</title>
+    <link href="https://jra.jp/news/202612/122106.html"/>
+    <id>urn:sha1:f685ca78f00aa0f7a5997817fd72a5376f2230dc</id>
+    <published>2026-12-21T12:00:00+09:00</published>
+    <updated>2026-12-21T12:00:00+09:00</updated>
+    <category term="その他"/>
+    <summary>カテゴリ：その他／掲載日：2026-12-21</summary>
+  </entry>
   <entry>
     <title>朝日杯フューチュリティステークス（GⅠ）の「ジョッキーカメラ」映像について</title>
     <link href="https://jra.jp/news/202612/122006.html"/>
