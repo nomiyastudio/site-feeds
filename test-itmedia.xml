@@ -4,7 +4,23 @@
   <subtitle>Muse自動巡回 新方式のテスト用フィード</subtitle>
   <link href="https://www.itmedia.co.jp/news/subtop/news/"/>
   <id>urn:site-patrol:test-itmedia</id>
-  <updated>2026-12-23T14:26:44+09:00</updated>
+  <updated>2026-12-24T07:26:15+09:00</updated>
+  <entry>
+    <title>「ミリシタ」開発環境に不正アクセス、最大約50万アカウントの情報漏えい 課金履歴など</title>
+    <link href="https://www.itmedia.co.jp/news/article/2612/24/2000004359/"/>
+    <id>urn:sha1:5d9336ffc04c08474acafdc2541fb2aafd73d732</id>
+    <published>2026-12-24T07:26:15+09:00</published>
+    <updated>2026-12-24T07:26:15+09:00</updated>
+    <summary>出典：ITmedia NEWS（テスト）／掲載日：2026-12-24</summary>
+  </entry>
+  <entry>
+    <title>SpaceX、ウクライナでのStarlink利用制限を認める 契約外の軍事利用が理由</title>
+    <link href="https://www.itmedia.co.jp/news/article/2612/24/2000004358/"/>
+    <id>urn:sha1:e6825d02d7cc5d003dffab960752e324a20ff440</id>
+    <published>2026-12-24T07:18:36+09:00</published>
+    <updated>2026-12-24T07:18:36+09:00</updated>
+    <summary>出典：ITmedia NEWS（テスト）／掲載日：2026-12-24</summary>
+  </entry>
   <entry>
     <title>医師の個人情報が漏えい 日本専門医機構の委託先にサイバー攻撃 氏名や住所、パスワードなど流出の可能性</title>
     <link href="https://www.itmedia.co.jp/news/article/2612/23/2000004333/"/>
