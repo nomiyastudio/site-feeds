@@ -4,7 +4,16 @@
   <subtitle>Museが自動生成した非公式フィード</subtitle>
   <link href="https://jra.jp/news/index.html"/>
   <id>urn:site-patrol:jra-news</id>
-  <updated>2026-12-22T12:00:00+09:00</updated>
+  <updated>2026-12-23T12:00:00+09:00</updated>
+  <entry>
+    <title>有馬記念（GⅠ）外国馬情報 調教状況・関係者コメント（12月23日（水曜））</title>
+    <link href="https://jra.jp/news/202612/122301.html"/>
+    <id>urn:sha1:918d0c8d2e152e83249750bf194e928d801567c9</id>
+    <published>2026-12-23T12:00:00+09:00</published>
+    <updated>2026-12-23T12:00:00+09:00</updated>
+    <category term="レース関連"/>
+    <summary>カテゴリ：レース関連／掲載日：2026-12-23</summary>
+  </entry>
   <entry>
     <title>職員の懲戒処分</title>
     <link href="https://jra.jp/news/202612/122201.html"/>
