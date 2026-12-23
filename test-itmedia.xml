@@ -4,7 +4,15 @@
   <subtitle>Muse自動巡回 新方式のテスト用フィード</subtitle>
   <link href="https://www.itmedia.co.jp/news/subtop/news/"/>
   <id>urn:site-patrol:test-itmedia</id>
-  <updated>2026-12-24T07:26:15+09:00</updated>
+  <updated>2026-12-24T07:43:19+09:00</updated>
+  <entry>
+    <title>ケンタッキー、最大1745万人分の会員情報流出か 外部データ分析サービスに不正アクセス</title>
+    <link href="https://www.itmedia.co.jp/news/article/2612/24/2000004360/"/>
+    <id>urn:sha1:936bcbaac3499f551f8b26d10a72531886bbf94c</id>
+    <published>2026-12-24T07:43:19+09:00</published>
+    <updated>2026-12-24T07:43:19+09:00</updated>
+    <summary>出典：ITmedia NEWS（テスト）／掲載日：2026-12-24</summary>
+  </entry>
   <entry>
     <title>「ミリシタ」開発環境に不正アクセス、最大約50万アカウントの情報漏えい 課金履歴など</title>
     <link href="https://www.itmedia.co.jp/news/article/2612/24/2000004359/"/>
