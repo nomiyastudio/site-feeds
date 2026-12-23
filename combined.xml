@@ -4,7 +4,15 @@
   <subtitle>Museが自動生成した非公式フィード（複数サイトのまとめ）</subtitle>
   <link href="https://nomiyastudio.github.io/site-feeds/"/>
   <id>urn:site-patrol:combined</id>
-  <updated>2026-12-18T12:00:00+09:00</updated>
+  <updated>2026-12-23T12:00:00+09:00</updated>
+  <entry>
+    <title>【ひまわりの郷】2027年1月月間予定表（ひまわり通信1月）</title>
+    <link href="https://himawari-sato.com/info/20261223"/>
+    <id>urn:sha1:c9f3283e8846e1d8ad8c908e21a140f3a83ae150</id>
+    <published>2026-12-23T12:00:00+09:00</published>
+    <updated>2026-12-23T12:00:00+09:00</updated>
+    <summary>出典：ひまわりの郷／掲載日：2026-12-23</summary>
+  </entry>
   <entry>
     <title>【ガルクラLIVE】トゲナシトゲアリ ONE-MAN LIVE 凛音の耀 のページが更新されました</title>
     <link href="https://girls-band-cry.com/live/post-26.html"/>
@@ -12,6 +20,14 @@
     <published>2026-12-18T12:00:00+09:00</published>
     <updated>2026-12-18T12:00:00+09:00</updated>
     <summary>出典：ガルクラLIVE／掲載日：2026-12-18</summary>
+  </entry>
+  <entry>
+    <title>【ひまわりの郷】【2027/2/13】ルロット・オーケストラ 創作楽器の博物館 〜日用品楽器の極み〜</title>
+    <link href="https://himawari-sato.com/info/20261216"/>
+    <id>urn:sha1:49afeea70a2c6ef8330bd11162c5f59cee06745f</id>
+    <published>2026-12-16T12:00:00+09:00</published>
+    <updated>2026-12-16T12:00:00+09:00</updated>
+    <summary>出典：ひまわりの郷／掲載日：2026-12-16</summary>
   </entry>
   <entry>
     <title>【ガルクラLIVE】トゲナシトゲアリ ONE-MAN LIVE 凛音の耀 のページが更新されました</title>
