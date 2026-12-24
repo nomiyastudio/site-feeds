@@ -4,7 +4,23 @@
   <subtitle>Muse自動巡回 新方式のテスト用フィード</subtitle>
   <link href="https://www.itmedia.co.jp/news/subtop/news/"/>
   <id>urn:site-patrol:test-itmedia</id>
-  <updated>2026-12-24T07:43:19+09:00</updated>
+  <updated>2026-12-24T09:23:21+09:00</updated>
+  <entry>
+    <title>Cloudflare、AIサイバー攻撃の急増を報告 インシデント対応の依頼は12月に入り3000％増</title>
+    <link href="https://www.itmedia.co.jp/news/article/2612/24/2000004362/"/>
+    <id>urn:sha1:0ec2a86a3bf99612e8b6491f230415967878ff2c</id>
+    <published>2026-12-24T09:23:21+09:00</published>
+    <updated>2026-12-24T09:23:21+09:00</updated>
+    <summary>出典：ITmedia NEWS（テスト）／掲載日：2026-12-24</summary>
+  </entry>
+  <entry>
+    <title>「お名前.com」サーバにまた不正アクセス、顧客の認証情報取得されたおそれ 一部サービス停止中</title>
+    <link href="https://www.itmedia.co.jp/news/article/2612/24/2000004361/"/>
+    <id>urn:sha1:72b0b95305c570e72bade8521928f2d5cf109661</id>
+    <published>2026-12-24T08:49:52+09:00</published>
+    <updated>2026-12-24T08:49:52+09:00</updated>
+    <summary>出典：ITmedia NEWS（テスト）／掲載日：2026-12-24</summary>
+  </entry>
   <entry>
     <title>ケンタッキー、最大1745万人分の会員情報流出か 外部データ分析サービスに不正アクセス</title>
     <link href="https://www.itmedia.co.jp/news/article/2612/24/2000004360/"/>
