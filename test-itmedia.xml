@@ -4,7 +4,23 @@
   <subtitle>Muse自動巡回 新方式のテスト用フィード</subtitle>
   <link href="https://www.itmedia.co.jp/news/subtop/news/"/>
   <id>urn:site-patrol:test-itmedia</id>
-  <updated>2026-12-24T11:21:00+09:00</updated>
+  <updated>2026-12-24T12:44:04+09:00</updated>
+  <entry>
+    <title>じゃんぱら、約78万件の個人情報漏えい 一部は口座番号も 委託先の開発環境経由で不正アクセス</title>
+    <link href="https://www.itmedia.co.jp/news/article/2612/24/2000004373/"/>
+    <id>urn:sha1:2436042a263b6eb15c69d0d5f766a9d8bb606fe2</id>
+    <published>2026-12-24T12:44:04+09:00</published>
+    <updated>2026-12-24T12:44:04+09:00</updated>
+    <summary>出典：ITmedia NEWS（テスト）／掲載日：2026-12-24</summary>
+  </entry>
+  <entry>
+    <title>競輪の基幹システムに不正アクセス、24日の全レース中止 「競輪公式投票CTC」会員情報流出か</title>
+    <link href="https://www.itmedia.co.jp/news/article/2612/24/2000004368/"/>
+    <id>urn:sha1:3f385776e838e32fefe4c4ede6c4f5f3730c8ec3</id>
+    <published>2026-12-24T12:05:07+09:00</published>
+    <updated>2026-12-24T12:05:07+09:00</updated>
+    <summary>出典：ITmedia NEWS（テスト）／掲載日：2026-12-24</summary>
+  </entry>
   <entry>
     <title>ドスパラに不正アクセス、26年間分・727万人超の顧客情報漏えいか 銀行口座情報も</title>
     <link href="https://www.itmedia.co.jp/news/article/2612/24/2000004366/"/>
