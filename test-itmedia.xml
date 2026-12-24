@@ -4,7 +4,23 @@
   <subtitle>Muse自動巡回 新方式のテスト用フィード</subtitle>
   <link href="https://www.itmedia.co.jp/news/subtop/news/"/>
   <id>urn:site-patrol:test-itmedia</id>
-  <updated>2026-12-24T09:23:21+09:00</updated>
+  <updated>2026-12-24T11:21:00+09:00</updated>
+  <entry>
+    <title>ドスパラに不正アクセス、26年間分・727万人超の顧客情報漏えいか 銀行口座情報も</title>
+    <link href="https://www.itmedia.co.jp/news/article/2612/24/2000004366/"/>
+    <id>urn:sha1:662caa6714cff59553396cc0019d8321d2184803</id>
+    <published>2026-12-24T11:21:00+09:00</published>
+    <updated>2026-12-24T11:21:00+09:00</updated>
+    <summary>出典：ITmedia NEWS（テスト）／掲載日：2026-12-24</summary>
+  </entry>
+  <entry>
+    <title>サム・アルトマンCEO、AIの「賢さ」に上限を設ける連邦機関の新設を提案</title>
+    <link href="https://www.itmedia.co.jp/news/article/2612/24/2000004364/"/>
+    <id>urn:sha1:1e0d55f9411dfa9069e06178d6806ea60e7e530b</id>
+    <published>2026-12-24T10:51:08+09:00</published>
+    <updated>2026-12-24T10:51:08+09:00</updated>
+    <summary>出典：ITmedia NEWS（テスト）／掲載日：2026-12-24</summary>
+  </entry>
   <entry>
     <title>Cloudflare、AIサイバー攻撃の急増を報告 インシデント対応の依頼は12月に入り3000％増</title>
     <link href="https://www.itmedia.co.jp/news/article/2612/24/2000004362/"/>
