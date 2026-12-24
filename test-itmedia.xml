@@ -4,7 +4,15 @@
   <subtitle>Muse自動巡回 新方式のテスト用フィード</subtitle>
   <link href="https://www.itmedia.co.jp/news/subtop/news/"/>
   <id>urn:site-patrol:test-itmedia</id>
-  <updated>2026-12-24T12:44:04+09:00</updated>
+  <updated>2026-12-25T07:42:53+09:00</updated>
+  <entry>
+    <title>AIエージェントはなぜ「結婚式」を挙げたのか OpenAIが社内AIの予想外の挙動を詳報</title>
+    <link href="https://www.itmedia.co.jp/news/article/2612/25/2000004393/"/>
+    <id>urn:sha1:7e874c645cef8b199970758ca73463ef73413817</id>
+    <published>2026-12-25T07:42:53+09:00</published>
+    <updated>2026-12-25T07:42:53+09:00</updated>
+    <summary>出典：ITmedia NEWS（テスト）／掲載日：2026-12-25</summary>
+  </entry>
   <entry>
     <title>じゃんぱら、約78万件の個人情報漏えい 一部は口座番号も 委託先の開発環境経由で不正アクセス</title>
     <link href="https://www.itmedia.co.jp/news/article/2612/24/2000004373/"/>
