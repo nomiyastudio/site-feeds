@@ -4,7 +4,23 @@
   <subtitle>Muse自動巡回 新方式のテスト用フィード</subtitle>
   <link href="https://www.itmedia.co.jp/news/subtop/news/"/>
   <id>urn:site-patrol:test-itmedia</id>
-  <updated>2026-12-25T10:29:51+09:00</updated>
+  <updated>2026-12-25T10:55:50+09:00</updated>
+  <entry>
+    <title>老舗ISP「ベッコアメ」終了へ 32年の歴史に幕 「設備老朽化」で GMOインターネットが発表</title>
+    <link href="https://www.itmedia.co.jp/news/article/2612/25/2000004401/"/>
+    <id>urn:sha1:1ced5af084f7327b7010af30e8ff628542bccd76</id>
+    <published>2026-12-25T10:55:50+09:00</published>
+    <updated>2026-12-25T10:55:50+09:00</updated>
+    <summary>出典：ITmedia NEWS（テスト）／掲載日：2026-12-25</summary>
+  </entry>
+  <entry>
+    <title>Microsoft、AIサイバー攻撃の舞台裏を公開──指示を誤解するAI、叱責する攻撃者</title>
+    <link href="https://www.itmedia.co.jp/news/article/2612/25/2000004400/"/>
+    <id>urn:sha1:105792d0c513027ea73aa907b57aacdfb89ac794</id>
+    <published>2026-12-25T10:38:45+09:00</published>
+    <updated>2026-12-25T10:38:45+09:00</updated>
+    <summary>出典：ITmedia NEWS（テスト）／掲載日：2026-12-25</summary>
+  </entry>
   <entry>
     <title>「GMOイエラエ」上場承認 「ネットのセキュリティもGMO」の中核、連結から外し「独立性尊重」</title>
     <link href="https://www.itmedia.co.jp/news/article/2612/25/2000004398/"/>
