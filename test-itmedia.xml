@@ -4,7 +4,15 @@
   <subtitle>Muse自動巡回 新方式のテスト用フィード</subtitle>
   <link href="https://www.itmedia.co.jp/news/subtop/news/"/>
   <id>urn:site-patrol:test-itmedia</id>
-  <updated>2026-12-25T10:55:50+09:00</updated>
+  <updated>2026-12-25T11:56:02+09:00</updated>
+  <entry>
+    <title>「楽天ペイ」全iOSで一部機能停止 残高の銀行出金など iOS 26未満はチャージも不可</title>
+    <link href="https://www.itmedia.co.jp/news/article/2612/25/2000004403/"/>
+    <id>urn:sha1:1472335caf5d13c906009fcabebed28998ab9327</id>
+    <published>2026-12-25T11:56:02+09:00</published>
+    <updated>2026-12-25T11:56:02+09:00</updated>
+    <summary>出典：ITmedia NEWS（テスト）／掲載日：2026-12-25</summary>
+  </entry>
   <entry>
     <title>老舗ISP「ベッコアメ」終了へ 32年の歴史に幕 「設備老朽化」で GMOインターネットが発表</title>
     <link href="https://www.itmedia.co.jp/news/article/2612/25/2000004401/"/>
