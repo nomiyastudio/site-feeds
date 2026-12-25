@@ -4,7 +4,23 @@
   <subtitle>Muse自動巡回 新方式のテスト用フィード</subtitle>
   <link href="https://www.itmedia.co.jp/news/subtop/news/"/>
   <id>urn:site-patrol:test-itmedia</id>
-  <updated>2026-12-25T11:56:02+09:00</updated>
+  <updated>2026-12-25T13:15:28+09:00</updated>
+  <entry>
+    <title>チューリッヒ生命、個人情報など最大150万件漏えい 解約済みや資料請求者も対象</title>
+    <link href="https://www.itmedia.co.jp/news/article/2612/25/2000004408/"/>
+    <id>urn:sha1:875814678e7cdd31022e7739df400f68de4a22b8</id>
+    <published>2026-12-25T13:15:28+09:00</published>
+    <updated>2026-12-25T13:15:28+09:00</updated>
+    <summary>出典：ITmedia NEWS（テスト）／掲載日：2026-12-25</summary>
+  </entry>
+  <entry>
+    <title>セカスト通販、クレカ情報5.4万件漏えい 全ケタ＋セキュリティコードも ログに6カ月間記録「適切でなかった」</title>
+    <link href="https://www.itmedia.co.jp/news/article/2612/25/2000004406/"/>
+    <id>urn:sha1:9a9306d3a089afb65414796c1b46556fe18587d3</id>
+    <published>2026-12-25T12:49:11+09:00</published>
+    <updated>2026-12-25T12:49:11+09:00</updated>
+    <summary>出典：ITmedia NEWS（テスト）／掲載日：2026-12-25</summary>
+  </entry>
   <entry>
     <title>「楽天ペイ」全iOSで一部機能停止 残高の銀行出金など iOS 26未満はチャージも不可</title>
     <link href="https://www.itmedia.co.jp/news/article/2612/25/2000004403/"/>
