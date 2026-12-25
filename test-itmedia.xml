@@ -4,7 +4,31 @@
   <subtitle>Muse自動巡回 新方式のテスト用フィード</subtitle>
   <link href="https://www.itmedia.co.jp/news/subtop/news/"/>
   <id>urn:site-patrol:test-itmedia</id>
-  <updated>2026-12-25T07:42:53+09:00</updated>
+  <updated>2026-12-25T09:35:14+09:00</updated>
+  <entry>
+    <title>オランダ裁判所、MetaのAIグラスの販売を禁止 プライバシー侵害とGDPR違反で</title>
+    <link href="https://www.itmedia.co.jp/news/article/2612/25/2000004397/"/>
+    <id>urn:sha1:b91922b1fae2286f9431d7fd9b134c9e8fabdb15</id>
+    <published>2026-12-25T09:35:14+09:00</published>
+    <updated>2026-12-25T09:35:14+09:00</updated>
+    <summary>出典：ITmedia NEWS（テスト）／掲載日：2026-12-25</summary>
+  </entry>
+  <entry>
+    <title>不正取引被害の「お名前.com」FX用VPS終了 ユーザー領域内に不正プログラム、データ返却不能</title>
+    <link href="https://www.itmedia.co.jp/news/article/2612/25/2000004396/"/>
+    <id>urn:sha1:e417e015f9f7cdf7682ce80b469abf922d3fcfad</id>
+    <published>2026-12-25T09:13:44+09:00</published>
+    <updated>2026-12-25T09:13:44+09:00</updated>
+    <summary>出典：ITmedia NEWS（テスト）／掲載日：2026-12-25</summary>
+  </entry>
+  <entry>
+    <title>“ギガ売買”できる「メルカリモバイル」終了 わずか2年4カ月と短命に終わる</title>
+    <link href="https://www.itmedia.co.jp/news/article/2612/25/2000004395/"/>
+    <id>urn:sha1:c40469fabaaaeab6cf71418a5acd4df36b5b8520</id>
+    <published>2026-12-25T08:46:26+09:00</published>
+    <updated>2026-12-25T08:46:26+09:00</updated>
+    <summary>出典：ITmedia NEWS（テスト）／掲載日：2026-12-25</summary>
+  </entry>
   <entry>
     <title>AIエージェントはなぜ「結婚式」を挙げたのか OpenAIが社内AIの予想外の挙動を詳報</title>
     <link href="https://www.itmedia.co.jp/news/article/2612/25/2000004393/"/>
