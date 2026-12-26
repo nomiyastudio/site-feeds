@@ -4,7 +4,16 @@
   <subtitle>Museが自動生成した非公式フィード</subtitle>
   <link href="https://jra.jp/news/index.html"/>
   <id>urn:site-patrol:jra-news</id>
-  <updated>2026-12-25T12:00:00+09:00</updated>
+  <updated>2026-12-26T12:00:00+09:00</updated>
+  <entry>
+    <title>第1回・第2回小倉競馬 競馬場来賓席が当たるUMACA抽選会【ウインズ小郡】</title>
+    <link href="https://jra.jp/news/202612/122604.html"/>
+    <id>urn:sha1:9a90dd4dcb98bfcd563a1beae67184fe837e3a1d</id>
+    <published>2026-12-26T12:00:00+09:00</published>
+    <updated>2026-12-26T12:00:00+09:00</updated>
+    <category term="イベント関連"/>
+    <summary>カテゴリ：イベント関連／掲載日：2026-12-26</summary>
+  </entry>
   <entry>
     <title>「投票照会サービス」「Club JRA-Net」休止のお知らせ</title>
     <link href="https://jra.jp/dento/systemmaintenance.html#rireki"/>
