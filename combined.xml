@@ -4,7 +4,15 @@
   <subtitle>Museが自動生成した非公式フィード（複数サイトのまとめ）</subtitle>
   <link href="https://nomiyastudio.github.io/site-feeds/"/>
   <id>urn:site-patrol:combined</id>
-  <updated>2026-12-23T12:00:00+09:00</updated>
+  <updated>2026-12-27T12:00:00+09:00</updated>
+  <entry>
+    <title>【ガルクラLIVE】FLOW THE FESTIVAL 2027</title>
+    <link href="https://www.flow-official.jp/cam/flowthefestival2027/"/>
+    <id>urn:sha1:e15f6033323ac8232f11a7eb810a94c7acad0538</id>
+    <published>2026-12-27T12:00:00+09:00</published>
+    <updated>2026-12-27T12:00:00+09:00</updated>
+    <summary>出典：ガルクラLIVE／掲載日：2026-12-27</summary>
+  </entry>
   <entry>
     <title>【ひまわりの郷】2027年1月月間予定表（ひまわり通信1月）</title>
     <link href="https://himawari-sato.com/info/20261223"/>
