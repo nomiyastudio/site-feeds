@@ -4,7 +4,20 @@
   <subtitle>Museが自動生成した非公式フィード（複数サイトのまとめ）</subtitle>
   <link href="https://nomiyastudio.github.io/site-feeds/"/>
   <id>urn:site-patrol:combined</id>
-  <updated>2026-12-27T12:00:00+09:00</updated>
+  <updated>2026-12-27T14:34:46+09:00</updated>
+  <entry>
+    <title>【ガルクラLIVE】【タイトル変更】 『ガールズバンドクライ THE MOVIE』全国へそ曲がりども集会in CLUB CITTA'</title>
+    <link href="https://girls-band-cry.com/live/post-27.html"/>
+    <id>urn:sha1:a8e20e7dbdf28751e0600036aa327222ddf903e0</id>
+    <published>2026-12-27T14:34:46+09:00</published>
+    <updated>2026-12-27T14:34:46+09:00</updated>
+    <summary>出典：ガルクラLIVE／掲載日：2026-12-27
+タイトル変更:
+『ガールズバンドクライ THE MOVIE』ガルクラパートナーズ集会 in CLUB CITTA'
+ ↓
+『ガールズバンドクライ THE MOVIE』全国へそ曲がりども集会in CLUB CITTA'
+（元の掲載日: 2026-12-06）</summary>
+  </entry>
   <entry>
     <title>【ガルクラLIVE】FLOW THE FESTIVAL 2027</title>
     <link href="https://www.flow-official.jp/cam/flowthefestival2027/"/>
@@ -110,7 +123,7 @@
     <summary>出典：テスト／掲載日：2026-12-07</summary>
   </entry>
   <entry>
-    <title>【ガルクラLIVE】『ガールズバンドクライ THE MOVIE』ガルクラパートナーズ集会 in CLUB CITTA'</title>
+    <title>【ガルクラLIVE】『ガールズバンドクライ THE MOVIE』全国へそ曲がりども集会in CLUB CITTA'</title>
     <link href="https://girls-band-cry.com/live/post-27.html"/>
     <id>urn:sha1:08f83355d7343e7cf7c1605106449bef44a14ff6</id>
     <published>2026-12-06T12:00:00+09:00</published>
