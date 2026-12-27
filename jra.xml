@@ -4,7 +4,61 @@
   <subtitle>Museが自動生成した非公式フィード</subtitle>
   <link href="https://jra.jp/news/index.html"/>
   <id>urn:site-patrol:jra-news</id>
-  <updated>2026-12-27T06:34:01+09:00</updated>
+  <updated>2026-12-27T12:00:00+09:00</updated>
+  <entry>
+    <title>【楽天銀行OKB支店】臨時メンテナンスのお知らせ</title>
+    <link href="https://jra.jp/dento/systemmaintenance.html#rakuten"/>
+    <id>urn:sha1:4def6a7ba55c6261a12271f6e2a48ccaa4bf171e</id>
+    <published>2026-12-27T12:00:00+09:00</published>
+    <updated>2026-12-27T12:00:00+09:00</updated>
+    <category term="馬券関連"/>
+    <summary>カテゴリ：馬券関連／掲載日：2026-12-27</summary>
+  </entry>
+  <entry>
+    <title>【三井住友銀行】1月3日（日曜）の夜間発売は定期メンテナンス時間帯にご注意ください</title>
+    <link href="https://jra.jp/dento/systemmaintenance.html#smbc"/>
+    <id>urn:sha1:248ad2e6b2487ad89744a9e840348bf238fd26c0</id>
+    <published>2026-12-27T12:00:00+09:00</published>
+    <updated>2026-12-27T12:00:00+09:00</updated>
+    <category term="馬券関連"/>
+    <summary>カテゴリ：馬券関連／掲載日：2026-12-27</summary>
+  </entry>
+  <entry>
+    <title>【ゆうちょ銀行】臨時メンテナンスのお知らせ</title>
+    <link href="https://jra.jp/dento/systemmaintenance.html#jpbank"/>
+    <id>urn:sha1:95fa289711f92f0f3e50cdef06ac754dbd5c820a</id>
+    <published>2026-12-27T12:00:00+09:00</published>
+    <updated>2026-12-27T12:00:00+09:00</updated>
+    <category term="馬券関連"/>
+    <summary>カテゴリ：馬券関連／掲載日：2026-12-27</summary>
+  </entry>
+  <entry>
+    <title>【りそな銀行・埼玉りそな銀行】臨時メンテナンスのお知らせ</title>
+    <link href="https://jra.jp/dento/systemmaintenance.html#risona"/>
+    <id>urn:sha1:b386cfeec9cba8e5bb8ce11d2481d2c59e513a4d</id>
+    <published>2026-12-27T12:00:00+09:00</published>
+    <updated>2026-12-27T12:00:00+09:00</updated>
+    <category term="馬券関連"/>
+    <summary>カテゴリ：馬券関連／掲載日：2026-12-27</summary>
+  </entry>
+  <entry>
+    <title>1月11日（祝日・月曜）週の平日払戻サービスについて</title>
+    <link href="https://jra.jp/news/202612/122702.html"/>
+    <id>urn:sha1:4c5937c38fe678882ab4581363618ed61b350a42</id>
+    <published>2026-12-27T12:00:00+09:00</published>
+    <updated>2026-12-27T12:00:00+09:00</updated>
+    <category term="馬券関連"/>
+    <summary>カテゴリ：馬券関連／掲載日：2026-12-27</summary>
+  </entry>
+  <entry>
+    <title>第71回有馬記念（GⅠ）の結果</title>
+    <link href="https://jra.jp/datafile/seiseki/g1/arima/result/arima2026.html"/>
+    <id>urn:sha1:8d10de4d9c124aea979f3a14159935b33f4f6268</id>
+    <published>2026-12-27T12:00:00+09:00</published>
+    <updated>2026-12-27T12:00:00+09:00</updated>
+    <category term="レース関連"/>
+    <summary>カテゴリ：レース関連／掲載日：2026-12-27</summary>
+  </entry>
   <entry>
     <title>【タイトル変更】 朝日杯フューチュリティステークス（GⅠ）の「ジョッキーカメラ」映像</title>
     <link href="https://jra.jp/news/202612/122006.html"/>
