@@ -4,7 +4,16 @@
   <subtitle>Museが自動生成した非公式フィード</subtitle>
   <link href="https://jra.jp/news/index.html"/>
   <id>urn:site-patrol:jra-news</id>
-  <updated>2026-12-27T12:00:00+09:00</updated>
+  <updated>2026-12-28T12:00:00+09:00</updated>
+  <entry>
+    <title>騎手2名の引退</title>
+    <link href="https://jra.jp/news/202612/122802.html"/>
+    <id>urn:sha1:9ee813428a57346c0d0ad6ba22ee08854966e623</id>
+    <published>2026-12-28T12:00:00+09:00</published>
+    <updated>2026-12-28T12:00:00+09:00</updated>
+    <category term="レース関連"/>
+    <summary>カテゴリ：レース関連／掲載日：2026-12-28</summary>
+  </entry>
   <entry>
     <title>2026年度「東京競馬記者クラブ賞」は武 豊騎手が受賞</title>
     <link href="https://jra.jp/news/202612/122709.html"/>
