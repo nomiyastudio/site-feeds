@@ -4,7 +4,16 @@
   <subtitle>Museが自動生成した非公式フィード（にじさんじ公式・PASH!+・インサイド）</subtitle>
   <link href="https://nomiyastudio.github.io/site-feeds/"/>
   <id>urn:site-patrol:nijisanji</id>
-  <updated>2026-12-30T12:00:00+09:00</updated>
+  <updated>2026-12-31T12:00:00+09:00</updated>
+  <entry>
+    <title>【にじさんじ公式】加賀美ハヤト(VTuberグループ「にじさんじ」所属)、YouTubeチャンネル登録者数100万人突破！</title>
+    <link href="https://www.nijisanji.jp/news/4949b5lj08e"/>
+    <id>urn:sha1:176a88c88d2bbccacbbe6255462ec775766dc261</id>
+    <published>2026-12-31T12:00:00+09:00</published>
+    <updated>2026-12-31T12:00:00+09:00</updated>
+    <category term="その他"/>
+    <summary>カテゴリ：その他／出典：にじさんじ公式／掲載日：2026-12-31</summary>
+  </entry>
   <entry>
     <title>【にじさんじ公式】にじさんじより新年の幕開けを彩る新グッズが2027年1月1日(金・祝)12時より発売！期間限定で送料負担キャンペーンも同時開催！</title>
     <link href="https://www.nijisanji.jp/news/bmoqcsa_s"/>
